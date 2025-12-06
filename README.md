@@ -1,4 +1,2 @@
 # Dragon-Cursor-Effect
 
-
----
